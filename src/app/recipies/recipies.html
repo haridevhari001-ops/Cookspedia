@@ -1,0 +1,81 @@
+<app-header />
+
+<div class="recipes-page container-fluid">
+    <div class="row">
+
+        <!-- Sidebar Filters -->
+        <aside class="col-sm-12 col-md-3 filters">
+
+            <h4 class="filters-title">Filters</h4>
+
+            <button class="filter-btn filter-all" type="button">
+                All recipes
+            </button>
+
+            <!-- Cuisine Filter -->
+            <button class="filter-btn" type="button" data-bs-toggle="collapse" data-bs-target="#cuisine"
+                aria-expanded="false" aria-controls="cuisine">
+                Cuisine
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="collapse w-100" id="cuisine">
+                <div class="filter-panel">
+                    Cuisine Filter
+                </div>
+            </div>
+
+            <!-- Meal Type Filter -->
+            <button class="filter-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mealtype"
+                aria-expanded="false" aria-controls="mealtype">
+                Meal type
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="collapse w-100" id="mealtype">
+                <div class="filter-panel">
+                    Meal Type Filter
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Main Recipes Section -->
+        <section class="col-sm-12 col-md-9 results">
+
+            <!-- Heading and Search -->
+            <div class="results-head d-flex justify-content-between align-items-end flex-wrap gap-3">
+
+                <h2 class="results-title">All dishes</h2>
+
+                <div class="results-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" placeholder="Search by dish or ingredient" aria-label="Search recipes"
+                        class="form-control">
+                </div>
+
+            </div>
+
+            <!-- Recipe Cards -->
+            <div class="recipe-grid">
+
+                <article class="dish-card">
+                    <div class="dish-img">
+                        <span class="dish-tag">Indian</span>
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80"
+                            alt="Biriyani" loading="lazy" />
+                    </div>
+                    <div class="dish-body">
+                        <h5 class="dish-title">Biriyani</h5>
+                        <p class="dish-cuisine">Indian cuisine</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </div>
+</div>
+
+<app-footer />

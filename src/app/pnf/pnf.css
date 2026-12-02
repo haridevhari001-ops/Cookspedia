@@ -1,0 +1,144 @@
+.pnf-container {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background: #fff6e6;
+    text-align: center;
+}
+
+.pnf-content {
+    max-width: 650px;
+    width: 100%;
+}
+
+.pnf-illustration {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: #1f3d2e;
+}
+
+.pnf-illustration>i:first-child {
+    font-size: 55px;
+    transform: rotate(-15deg);
+}
+
+.pnf-number {
+    font-size: clamp(85px, 18vw, 150px);
+    font-weight: 800;
+    line-height: 1;
+    color: #ff5a36;
+    margin: 0 15px;
+    letter-spacing: -8px;
+}
+
+.cookie-icon {
+    position: absolute;
+    right: -25px;
+    top: -15px;
+    font-size: 38px;
+    color: #ffc857;
+    transform: rotate(20deg);
+}
+
+.pnf-label {
+    display: inline-block;
+    background: #e8eee6;
+    color: #1f3d2e;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.pnf-content h1 {
+    color: #14201a;
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.pnf-content h1 span {
+    color: #ff5a36;
+}
+
+.pnf-content p {
+    max-width: 530px;
+    margin: 0 auto;
+    color: #5b675f;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.pnf-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-home,
+.btn-recipes {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.btn-home {
+    background: #1f3d2e;
+    color: white;
+}
+
+.btn-home:hover {
+    background: #14201a;
+    transform: translateY(-3px);
+}
+
+.btn-recipes {
+    border: 1px solid #1f3d2e;
+    color: #1f3d2e;
+}
+
+.btn-recipes:hover {
+    background: #1f3d2e;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.pnf-footer-text {
+    margin-top: 45px;
+    color: #5b675f;
+    font-size: 13px;
+}
+
+.pnf-footer-text i {
+    color: #ff5a36;
+    margin-right: 5px;
+}
+
+@media (max-width: 576px) {
+    .pnf-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .pnf-number {
+        letter-spacing: -5px;
+        margin: 0 8px;
+    }
+}

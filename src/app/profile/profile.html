@@ -1,0 +1,55 @@
+<app-header />
+
+<div class="container-fluid" style="min-height: 80vh;">
+    <!-- profile -->
+    <!-- Profile -->
+    <div class="row bg-success p-4">
+
+        <!-- Profile Image -->
+        <div class="col-md-4 d-flex justify-content-center align-items-center">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSQwZucS0NzU4BWc1AanV-bLf_xG4omx3dlK8i4qaNEw&s=10"
+                alt="profile" class="rounded-circle img-fluid"
+                style="width: 250px; height: 250px; object-fit: cover;" />
+        </div>
+
+        <!-- Profile Details -->
+        <div class="col-md-8 d-flex flex-column justify-content-center text-light">
+
+            <h4>Username</h4>
+
+            <p style="text-align: justify;">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Eos vel consectetur modi? Deserunt eveniet libero sequi ad
+                magni odit facilis numquam dolorem aliquam, minima error
+                neque consectetur repellendus quod enim.
+            </p>
+
+            <!-- Edit Profile Button -->
+            <div>
+                <app-profile-sidebar />
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- Downloads -->
+<div class="container-fluid my-4">
+    <h4 class="display-4">Downlaoded Recipies</h4>
+    <div class="my-3 d-flex justify-content-around flex-wrap gap-2">
+
+        <div class="d-flex justify-content-center flex-wrap gap-2">
+            <div class="card" style="width: 18rem;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhwWq7IOIqTu7k5nK3pP4vzVMziSlO4KPJJ1aNKSXWaf_bd6x2Un-jNw&s=10  "
+                    class="card-img-top" height="300px" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Biriyani</h5>
+                    <h5 class="card-title text-center">Indian</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<app-footer />

@@ -1,0 +1,257 @@
+<style>
+    /* SIGN IN PAGE */
+    .signin-container {
+        min-height: 88vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 50px 20px;
+        background:
+            radial-gradient(circle at 10% 20%, rgba(255, 200, 87, 0.18), transparent 30%),
+            radial-gradient(circle at 90% 80%, rgba(255, 90, 54, 0.12), transparent 30%),
+            #f6f1e7;
+    }
+
+    /* SIGN IN CARD */
+    .signin-card {
+        width: 100%;
+        max-width: 450px;
+        padding: 45px 40px;
+        background: rgba(255, 255, 255, 0.95);
+        border: 1px solid rgba(31, 61, 46, 0.08);
+        border-radius: 28px;
+        box-shadow: 0 20px 60px rgba(14, 34, 24, 0.12);
+        animation: cardAppear 0.7s ease both;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .signin-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 28px 70px rgba(14, 34, 24, 0.16);
+    }
+
+    /* HEADER */
+    .signin-header {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .signin-header i {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 75px;
+        height: 75px;
+        border-radius: 24px;
+        background: linear-gradient(135deg, #ff5a36, #ff9a45);
+        color: white;
+        font-size: 32px;
+        margin-bottom: 22px;
+        box-shadow: 0 10px 25px rgba(255, 90, 54, 0.25);
+    }
+
+    .signin-header h2 {
+        color: #0e2218;
+        font-size: 2rem;
+        font-weight: 800;
+        letter-spacing: -1px;
+        margin-bottom: 10px;
+    }
+
+    .signin-header p {
+        color: #7b837d;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* FORM */
+    .signin-card .form-label {
+        color: #1f3d2e;
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 9px;
+    }
+
+    .signin-card .form-control {
+        height: 52px;
+        padding: 12px 16px;
+        border-radius: 12px;
+        border: 1px solid #e5e8e4;
+        background: #fafbf9;
+        color: #14201a;
+        font-size: 14px;
+        transition: all 0.3s ease;
+    }
+
+    .signin-card .form-control::placeholder {
+        color: #a5aca7;
+    }
+
+    .signin-card .form-control:focus {
+        background: #fff;
+        border-color: #ff6b35;
+        box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.12);
+    }
+
+    /* REMEMBER ME */
+    .signin-card .form-check-label {
+        color: #68736b;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .signin-card .form-check-input {
+        cursor: pointer;
+        accent-color: #ff5a36;
+    }
+
+    .forgot-link,
+    .signup-text a {
+        color: #ff6138;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 700;
+        transition: color 0.3s ease;
+    }
+
+    .forgot-link:hover,
+    .signup-text a:hover {
+        color: #d94322;
+        text-decoration: underline;
+    }
+
+    /* SIGN IN BUTTON */
+    .signin-btn {
+        width: 100%;
+        padding: 15px;
+        border: none;
+        border-radius: 50px;
+        background: linear-gradient(135deg, #ff5a36, #ff8a3d);
+        color: #fff;
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: 0.4px;
+        box-shadow: 0 9px 22px rgba(255, 90, 54, 0.25);
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    .signin-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 28px rgba(255, 90, 54, 0.35);
+    }
+
+    .signin-btn:active {
+        transform: scale(0.98);
+    }
+
+    /* SIGN UP */
+    .signup-text {
+        text-align: center;
+        margin-top: 28px;
+        color: #7b837d;
+        font-size: 14px;
+    }
+
+    .signin-card .text-center a {
+        color: #1f3d2e;
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .signin-card .text-center a:hover {
+        color: #ff5a36;
+    }
+
+    /* ANIMATION */
+    @keyframes cardAppear {
+        from {
+            opacity: 0;
+            transform: translateY(25px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width: 576px) {
+        .signin-container {
+            min-height: 85vh;
+            padding: 35px 15px;
+        }
+
+        .signin-card {
+            padding: 35px 24px;
+            border-radius: 22px;
+        }
+
+        .signin-header h2 {
+            font-size: 1.7rem;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .signin-card,
+        .signin-card * {
+            animation: none !important;
+            transition: none !important;
+        }
+    }
+</style>
+
+
+<div class="signin-container">
+    <div class="signin-card">
+
+        <div class="signin-header">
+            <i class="fa-solid fa-fire-flame-simple"></i>
+            <h2>Welcome Back!</h2>
+            <p>Sign in to discover your favourite recipes.</p>
+        </div>
+
+        <form>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="Enter your email">
+            </div>
+
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" id="password" class="form-control" placeholder="Enter your password">
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="form-check">
+                    <input type="checkbox" class="form-check-input" id="remember">
+                    <label class="form-check-label" for="remember">
+                        Remember me
+                    </label>
+                </div>
+
+                <a routerLink="/forgot-password" class="forgot-link">
+                    Forgot Password?
+                </a>
+            </div>
+
+            <button type="submit" class="signin-btn">
+                Sign In
+            </button>
+        </form>
+
+        <div class="signup-text">
+            Don't have an account?
+            <a routerLink="/signup">Sign Up</a>
+        </div>
+
+        <div class="my-2 text-center">
+            <a routerLink="/">Go to Home →</a>
+        </div>
+
+    </div>
+</div>

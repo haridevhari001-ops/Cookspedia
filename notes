@@ -1,0 +1,11 @@
+Lazy loading:
+LL is an agular technique  in wich a particular module or component is loaded only when the user navigates to the route associated with it.
+ -Insteaded of loading the entire application at startup ,Angular loads only the required parts.
+
+
+
+
+Angular Module:
+
+cmd=>
+ -module_name>ng g c <component_name> --no-standalone

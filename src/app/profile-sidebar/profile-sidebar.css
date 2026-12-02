@@ -1,0 +1,55 @@
+/* Sidebar */
+.profile-sidebar {
+    width: 430px !important;
+    max-width: 100%;
+}
+
+/* Profile Image */
+.profile-image-wrapper {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    margin: 45px auto 35px;
+}
+
+.profile-icon {
+    font-size: 120px;
+    color: #999;
+}
+
+/* Upload Icon */
+.upload-icon {
+    position: absolute;
+    right: -5px;
+    bottom: 0;
+    width: 43px;
+    height: 43px;
+    background: #999;
+    color: white;
+    border: 3px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Name Input */
+.profile-sidebar .form-control {
+    height: 42px;
+    font-size: 16px;
+}
+
+/* Update Button */
+.profile-sidebar .btn-success {
+    padding: 9px 18px;
+    font-size: 16px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .profile-sidebar {
+        width: 85% !important;
+    }
+}

@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap');
+
+:host {
+    --ink: #1f1a20;
+    --muted: #6a6068;
+    --plum: #2d1b2e;
+    --lime: #c9e265;
+    --peach: #ffb59e;
+    --paper: #faf8f4;
+    display: block;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+}
+
+:host .recipes-page {
+    min-height: 80vh;
+    padding: 40px 24px 72px;
+}
+
+:host a:focus-visible,
+:host button:focus-visible,
+:host input:focus-visible {
+    outline: 3px solid var(--plum);
+    outline-offset: 2px;
+}
+
+/* ============ FILTERS ============ */
+:host .filters {
+    padding: 8px 28px 8px 12px;
+}
+
+:host .filters-title {
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    color: var(--plum);
+    margin: 0 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--plum);
+}
+
+:host .filter-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 11px 16px;
+    background: #fff;
+    color: var(--plum);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-align: left;
+    border: 2px solid var(--plum);
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+:host .filter-btn:hover {
+    background: var(--peach);
+}
+
+:host .filter-btn[aria-expanded="true"] {
+    background: var(--lime);
+}
+
+:host .filter-btn[aria-expanded="true"] i {
+    transform: rotate(180deg);
+}
+
+:host .filter-btn i {
+    font-size: 0.8rem;
+    transition: transform 0.25s ease;
+}
+
+:host .filter-all {
+    background: var(--plum);
+    color: var(--paper);
+    box-shadow: 3px 3px 0 var(--lime);
+}
+
+:host .filter-all:hover {
+    background: var(--plum);
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--lime);
+}
+
+:host .filter-panel {
+    margin: 0 0 10px;
+    padding: 14px 16px;
+    background: #fff;
+    border: 2px dashed rgba(45, 27, 46, 0.4);
+    border-radius: 10px;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+/* ============ RESULTS ============ */
+:host .results {
+    padding: 8px 12px;
+}
+
+:host .results-head {
+    padding-bottom: 20px;
+    margin-bottom: 32px;
+    border-bottom: 2px solid var(--plum);
+}
+
+:host .results-title {
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    line-height: 1;
+    color: var(--plum);
+    margin: 0;
+}
+
+:host .results-search {
+    position: relative;
+    flex: 1 1 280px;
+    max-width: 420px;
+}
+
+:host .results-search i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+:host .results-search .form-control {
+    height: 44px;
+    padding-left: 38px;
+    background: #fff;
+    border: 2px solid var(--plum);
+    border-radius: 10px;
+    font-size: 0.95rem;
+}
+
+:host .results-search .form-control:focus {
+    border-color: var(--plum);
+    box-shadow: 3px 3px 0 var(--lime);
+}
+
+/* ============ DISH CARDS ============ */
+:host .recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 28px;
+}
+
+:host .dish-card {
+    background: #fff;
+    border: 2px solid var(--plum);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 5px 5px 0 var(--lime);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+:host .dish-card:hover {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 var(--lime);
+}
+
+:host .dish-img {
+    position: relative;
+    height: 220px;
+    border-bottom: 2px solid var(--plum);
+    background: var(--peach);
+}
+
+:host .dish-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+:host .dish-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    padding: 3px 12px;
+    background: var(--lime);
+    color: var(--plum);
+    border: 1.5px solid var(--plum);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+:host .dish-body {
+    padding: 18px 20px 20px;
+}
+
+:host .dish-title {
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: var(--plum);
+    margin: 0 0 4px;
+}
+
+:host .dish-cuisine {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    :host .filters {
+        border-right: 2px solid var(--plum);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    :host *,
+    :host *::before,
+    :host *::after {
+        transition: none !important;
+    }
+}

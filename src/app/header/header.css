@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap');
+
+/* Header */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.site-navbar {
+    background: #faf8f4;
+    border-bottom: 2px solid #2d1b2e;
+    padding: 12px 0;
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+}
+
+/* Brand */
+.site-navbar .navbar-brand {
+    font-family: 'Gloock', Georgia, serif;
+    font-size: 1.45rem;
+    color: #2d1b2e;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #c9e265;
+    color: #2d1b2e;
+    font-size: 0.9rem;
+}
+
+/* Navigation links */
+.site-navbar .nav-link {
+    color: #6a6068;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 14px;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.site-navbar .nav-link:hover {
+    color: #2d1b2e;
+}
+
+.site-navbar .nav-link.active {
+    color: #2d1b2e;
+    font-weight: 600;
+}
+
+.site-navbar .nav-link.active::after {
+    content: '';
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 2px;
+    height: 3px;
+    background: #ffb59e;
+}
+
+.site-navbar .nav-link:focus-visible,
+.site-search button:focus-visible,
+.btn-signin:focus-visible {
+    outline: 3px solid #2d1b2e;
+    outline-offset: 2px;
+}
+
+/* Search */
+.site-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    margin-left: 12px;
+    padding: 0 4px 0 14px;
+    background: #fff;
+    border: 2px solid #2d1b2e;
+    border-radius: 10px;
+}
+
+.site-search:focus-within {
+    box-shadow: 3px 3px 0 #c9e265;
+}
+
+.search-icon {
+    color: #6a6068;
+    font-size: 0.85rem;
+}
+
+.site-search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #1f1a20;
+    font-size: 0.9rem;
+    width: 170px;
+}
+
+.site-search input::placeholder {
+    color: #8b8189;
+}
+
+.site-search button {
+    height: 28px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2d1b2e;
+    color: #faf8f4;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Authentication */
+.site-auth {
+    display: flex;
+    align-items: center;
+    margin-left: 12px;
+}
+
+.btn-signin {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    padding: 0 22px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    color: #2d1b2e;
+    background: #c9e265;
+    border: 2px solid #2d1b2e;
+    box-shadow: 3px 3px 0 #2d1b2e;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-signin:hover {
+    color: #2d1b2e;
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 #2d1b2e;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .site-navbar .navbar-collapse {
+        padding: 12px 5px;
+    }
+
+    .site-navbar .nav-link.active::after {
+        right: auto;
+        width: 28px;
+    }
+
+    .site-search {
+        margin: 10px 0;
+        width: 100%;
+    }
+
+    .site-search input {
+        width: 100%;
+    }
+
+    .site-auth {
+        margin: 10px 0;
+    }
+
+    .site-auth a {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-signin,
+    .site-navbar .nav-link {
+        transition: none;
+    }
+}

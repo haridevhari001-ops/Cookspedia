@@ -1,0 +1,46 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+    font-family: "Merriweather", serif;
+
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Navbar alignment */
+.site-navbar .navbar-collapse {
+    align-items: center;
+}
+
+.site-auth {
+    flex-shrink: 0;
+}
+
+.site-search {
+    flex-shrink: 0;
+}
+
+/* Better responsive navbar */
+@media (max-width: 991.98px) {
+    .site-navbar .navbar-collapse {
+        padding: 15px 5px;
+    }
+
+    .site-navbar .navbar-nav {
+        margin-bottom: 10px;
+    }
+
+    .site-search {
+        margin: 10px 0;
+    }
+
+    .site-auth {
+        width: 100%;
+        padding-top: 8px;
+    }
+}

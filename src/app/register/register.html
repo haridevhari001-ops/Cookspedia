@@ -1,0 +1,114 @@
+<div class="container-fluid signup-container d-flex align-items-center justify-content-center">
+
+    <div class="row w-100 align-items-center">
+
+        <!-- Signup Form -->
+        <div class="col-sm-12 col-md-6 col-lg-5 mx-auto">
+
+            <div class="signup-card">
+
+                <div class="text-center mb-4">
+                    <h2 class="brand-name">
+                        CooksPedia
+                        <i class="fa-solid fa-fire-flame-simple"></i>
+                    </h2>
+                    <h4 class="mt-3">Create Your Account</h4>
+                    <p class="text-muted">Join us and discover delicious recipes!</p>
+                </div>
+
+                <form #signupForm="ngForm" (ngSubmit)="signup()">
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" placeholder="Enter your email" name="email"
+                            [(ngModel)]="user.email" required email #email="ngModel">
+
+                        @if (email.invalid && email.touched) {
+                        <small class="text-danger">Enter a valid email address.</small>
+                        }
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input type="text" class="form-control" placeholder="Enter your username" name="name"
+                            [(ngModel)]="user.name" required minlength="3" #name="ngModel">
+
+                        @if (name.invalid && name.touched) {
+                        <small class="text-danger">Username must contain at least 3 characters.</small>
+                        }
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control" placeholder="Enter your password" name="password"
+                            [(ngModel)]="user.password" required minlength="6" #password="ngModel">
+
+                        @if (password.invalid && password.touched) {
+                        <small class="text-danger">Password must contain at least 6 characters.</small>
+                        }
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Confirm Password</label>
+                        <input type="password" class="form-control" placeholder="Confirm your password"
+                            name="confirmPassword" [(ngModel)]="confirmPassword" required>
+                    </div>
+
+                    @if (confirmPassword && user.password !== confirmPassword) {
+                    <small class="text-danger">Passwords do not match.</small>
+                    }
+
+                    @if (errorMessage) {
+                    <div class="alert alert-danger mt-3">
+                        {{ errorMessage }}
+                    </div>
+                    }
+
+                    @if (successMessage) {
+                    <div class="alert alert-success mt-3">
+                        {{ successMessage }}
+                    </div>
+                    }
+
+                    <button type="submit" class="btn signup-btn w-100 mt-3"
+                        [disabled]="signupForm.invalid || user.password !== confirmPassword || isLoading">
+
+                        {{ isLoading ? 'Creating Account...' : 'Sign Up' }}
+
+                    </button>
+
+                </form>
+
+                <div class="text-center mt-4">
+                    <p>Already have an account?
+                        <a routerLink="/signin">Sign In</a>
+                    </p>
+                    <a routerLink="/" class="home-link">← Back to Home</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Right Side Content -->
+        <div class="col-sm-12 col-md-6 d-none d-md-block px-5">
+
+            <h1 class="display-5 fw-bold">Cook. Explore. Enjoy!</h1>
+
+            <p class="text-muted mt-3">
+                Create your CooksPedia account and make your cooking
+                experience more enjoyable.
+            </p>
+
+            <h4 class="mt-4">What will you get?</h4>
+
+            <ul class="benefits-list mt-3">
+                <li><i class="fa-solid fa-check"></i> Discover different recipes</li>
+                <li><i class="fa-solid fa-check"></i> Easy cooking methods</li>
+                <li><i class="fa-solid fa-check"></i> Save your favourite recipes</li>
+                <li><i class="fa-solid fa-check"></i> Download recipes anytime</li>
+            </ul>
+
+        </div>
+
+    </div>
+</div>

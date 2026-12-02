@@ -1,0 +1,49 @@
+<header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-light site-navbar">
+        <div class="container-fluid px-3 px-lg-4">
+
+            <!-- Brand -->
+            <a class="navbar-brand" routerLink="/">
+                <i class="fa-solid fa-bowl-food brand-icon"></i>
+                Plate &amp; Pan
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation -->
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/" routerLinkActive="active">Start here</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/recipes" routerLinkActive="active">All dishes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/about" routerLinkActive="active">Our kitchen</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/contact" routerLinkActive="active">Say hello</a>
+                    </li>
+                </ul>
+
+                <!-- Search -->
+                <form class="site-search" role="search">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" placeholder="Try &quot;lemon chicken&quot;" aria-label="Search">
+                    <button type="submit" aria-label="Submit search">Go</button>
+                </form>
+
+                <!-- Authentication -->
+                <div class="site-auth">
+                    <a class="btn-signin" routerLink="/signin">Sign in</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
