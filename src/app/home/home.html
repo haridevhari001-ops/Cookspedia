@@ -1,157 +1,263 @@
+
 <app-header />
 
-<main>
-    <!-- Hero -->
-    <section class="hero">
-        <div class="container">
-            <div class="row align-items-center g-5">
+<main class="home-page">
 
-                <div class="col-12 col-lg-6">
-                    <h1>Dinner, decided.</h1>
-                    <p class="hero-lead">
-                        Plate &amp; Pan is a small shelf of recipes we have cooked more than once: short ingredient
-                        lists, steps you can follow with one eye on the pan, and times that match your real kitchen.
-                    </p>
-                    <div class="d-flex flex-wrap">
-                        <a routerLink="/recipes" href="/recipes" class="btn-main">Find a dish</a>
-                        <a href="#trending" class="btn-ghost">What people are making</a>
-                    </div>
-                    <ul class="hero-facts">
-                        <li><i class="fa-regular fa-clock"></i>Most dishes done within 35 minutes</li>
-                        <li><i class="fa-solid fa-list-check"></i>Every step numbered</li>
-                    </ul>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-container">
+
+            <div class="hero-content">
+                <span class="eyebrow">
+                    <i class="fa-solid fa-utensils"></i>
+                    YOUR DAILY FOOD INSPIRATION
+                </span>
+
+                <h1>
+                    Discover the art of
+                    <span>delicious</span>
+                    cooking.
+                </h1>
+
+                <p>
+                    Explore wonderful recipes, discover new flavours
+                    and bring something special to your table.
+                    Your next favourite meal starts here.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#popular-recipes" class="primary-btn">
+                        Explore Recipes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#app-section" class="secondary-btn">
+                        Discover More
+                    </a>
                 </div>
 
-                <div class="col-12 col-lg-6 pizza-stage">
-                    <img id="imgpizza" src="https://www.freeiconspng.com/uploads/pizza-png-15.png"
-                        alt="A freshly baked pizza" class="img-fluid" />
+                <div class="hero-note">
+                    <span><i class="fa-solid fa-leaf"></i> Fresh ideas</span>
+                    <span><i class="fa-solid fa-heart"></i> Made with love</span>
                 </div>
-
             </div>
+
+            <div class="hero-visual">
+                <div class="hero-circle"></div>
+
+                <span class="floating-label label-top">
+                    <i class="fa-solid fa-fire"></i>
+                    Fresh & Delicious
+                </span>
+
+                <img
+                    id="imgpizza"
+                    src="https://png.pngtree.com/png-vector/20230831/ourmid/pngtree-pepperoni-pizza-isolated-with-clipping-path-png-image_9221595.png"
+                    alt="Delicious pepperoni pizza"
+                />
+
+                <div class="food-sticker">
+                    <span>100%</span>
+                    <small>Yummy</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom-text">
+            GOOD FOOD. GOOD MOOD. GOOD LIFE.
         </div>
     </section>
 
-    <!-- Trending recipes -->
-    <section class="recipes" id="trending">
-        <div class="container">
 
-            <div class="recipes-head d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
-                <div>
-                    <h2>On the stove this week</h2>
-                    <p>The four dishes most saved by home cooks right now.</p>
+    <!-- POPULAR RECIPES -->
+    <section class="recipes-section" id="popular-recipes">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">HANDPICKED FOR YOU</span>
+                <h2>Popular this week<span>.</span></h2>
+                <p>Discover the recipes everyone is loving right now.</p>
+            </div>
+
+            <a href="#popular-recipes" class="view-all">
+                Explore collection
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+
+        <div class="recipe-grid">
+
+            @if(popularRecipes.length > 0) {
+
+                @for(i of popularRecipes; track i._id) {
+
+                    <article class="recipe-card">
+
+                        <div class="recipe-image">
+                            <img
+                                [src]="i?.image"
+                                [alt]="i?.name"
+                                loading="lazy"
+                            />
+
+                            <span class="recipe-badge">
+                                <i class="fa-solid fa-star"></i>
+                                Popular
+                            </span>
+                        </div>
+
+                        <div class="recipe-content">
+                            <span class="recipe-category">
+                                {{i?.cuisine}}
+                            </span>
+
+                            <h3>{{i?.name}}</h3>
+
+                            <div class="recipe-card-bottom">
+                                <span>
+                                    <i class="fa-solid fa-utensils"></i>
+                                    Delicious choice
+                                </span>
+
+                                <span class="recipe-arrow">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                }
+
+            }
+            @else {
+                <div class="empty-recipes">
+                    <i class="fa-solid fa-bowl-food"></i>
+                    <h3>No recipes available!</h3>
+                    <p>Check back soon for delicious new recipes.</p>
                 </div>
-                <a routerLink="/recipes" href="/recipes" class="link-all">See every recipe</a>
-            </div>
+            }
 
-            <div class="menu-list">
-
-                <article class="recipe-card">
-                    <div class="recipe-img">
-                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
-                            alt="Margherita pizza" loading="lazy" />
-                    </div>
-                    <div class="recipe-body">
-                        <span class="recipe-tag">Pizza</span>
-                        <h3 class="recipe-title">Margherita, the short way</h3>
-                        <p class="recipe-desc">A hot oven, good tomatoes, and mozzarella torn by hand. Crisp edges
-                            in under ten minutes of baking.</p>
-                    </div>
-                    <div class="recipe-meta">
-                        <span><i class="fa-regular fa-clock"></i>25 mins</span>
-                        <span><i class="fa-solid fa-gauge-simple"></i>Easy</span>
-                    </div>
-                    <a routerLink="/recipes" href="/recipes" class="recipe-link">Cook this</a>
-                </article>
-
-                <article class="recipe-card">
-                    <div class="recipe-img">
-                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=600&q=80"
-                            alt="Roasted garlic alfredo" loading="lazy" />
-                    </div>
-                    <div class="recipe-body">
-                        <span class="recipe-tag">Pasta</span>
-                        <h3 class="recipe-title">Garlic cream fettuccine</h3>
-                        <p class="recipe-desc">Sweet roasted garlic melted into a parmesan sauce that clings to every
-                            ribbon of pasta.</p>
-                    </div>
-                    <div class="recipe-meta">
-                        <span><i class="fa-regular fa-clock"></i>20 mins</span>
-                        <span><i class="fa-solid fa-gauge-simple"></i>Easy</span>
-                    </div>
-                    <a routerLink="/recipes" href="/recipes" class="recipe-link">Cook this</a>
-                </article>
-
-                <article class="recipe-card">
-                    <div class="recipe-img">
-                        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80"
-                            alt="Smoky chipotle tacos" loading="lazy" />
-                    </div>
-                    <div class="recipe-body">
-                        <span class="recipe-tag">Mexican</span>
-                        <h3 class="recipe-title">Chipotle tacos with quick pickles</h3>
-                        <p class="recipe-desc">Smoky, a little spicy, and cooled down with avocado crema and bright
-                            pickled onions.</p>
-                    </div>
-                    <div class="recipe-meta">
-                        <span><i class="fa-regular fa-clock"></i>30 mins</span>
-                        <span><i class="fa-solid fa-gauge-simple"></i>Medium</span>
-                    </div>
-                    <a routerLink="/recipes" href="/recipes" class="recipe-link">Cook this</a>
-                </article>
-
-                <article class="recipe-card">
-                    <div class="recipe-img">
-                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80"
-                            alt="Molten chocolate lava cake" loading="lazy" />
-                    </div>
-                    <div class="recipe-body">
-                        <span class="recipe-tag">Dessert</span>
-                        <h3 class="recipe-title">Warm chocolate pudding cakes</h3>
-                        <p class="recipe-desc">Cut in and the middle runs. Make the batter ahead and bake when
-                            dessert is called.</p>
-                    </div>
-                    <div class="recipe-meta">
-                        <span><i class="fa-regular fa-clock"></i>35 mins</span>
-                        <span><i class="fa-solid fa-gauge-simple"></i>Medium</span>
-                    </div>
-                    <a routerLink="/recipes" href="/recipes" class="recipe-link">Cook this</a>
-                </article>
-
-            </div>
-
-            <!-- Banner -->
-            <div class="banner mt-5">
-                <div class="banner-child">
-                    <h1>Fifty recipes, none of them fussy.</h1>
-                    <p>
-                        Weeknight pastas, one-pan dinners, and desserts that look like effort but are not.
-                    </p>
-                    <a routerLink="/recipes" href="/recipes" class="banner-btn">Open the recipe shelf</a>
-                </div>
-            </div>
-
-            <!-- App Download -->
-            <div class="app-strip">
-                <div class="row align-items-center g-4">
-                    <div class="col-sm-12 col-md-5">
-                        <img src="https://cdni.iconscout.com/illustration/premium/thumb/mobile-application-build-up-illustration-svg-download-png-2406690.png"
-                            alt="Plate &amp; Pan mobile app" class="img-fluid" />
-                    </div>
-
-                    <div class="col-sm-12 col-md-7">
-                        <h2>Keep the recipe next to the stove</h2>
-                        <p>
-                            Get the app to save favourites, check off ingredients as you shop, and keep the screen
-                            awake while you cook.
-                        </p>
-                        <button type="button" class="btn app-btn">
-                            <i class="fa-solid fa-download"></i>Download the app
-                        </button>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
+
+
+    <!-- DISCOVER BANNER -->
+    <section class="discovery-section">
+
+        <div class="discovery-content">
+            <span class="section-label">COOK SOMETHING AMAZING</span>
+
+            <h2>
+                A little inspiration.
+                <br>
+                A lot of flavour.
+            </h2>
+
+            <p>
+                From quick everyday meals to special weekend dishes,
+                find the perfect recipe for every moment.
+            </p>
+
+            <a href="#popular-recipes" class="discovery-btn">
+                Start Exploring
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="discovery-decoration">
+            <i class="fa-solid fa-bowl-food"></i>
+            <span>50+</span>
+            <p>Ideas to explore</p>
+        </div>
+
+    </section>
+
+
+    <!-- MOBILE APP -->
+    <section class="app-section" id="app-section">
+
+        <div class="app-visual">
+            <div class="app-visual-circle"></div>
+
+            <img
+                src="https://cdni.iconscout.com/illustration/premium/thumb/mobile-application-build-up-illustration-svg-download-png-2406690.png"
+                alt="Mobile application illustration"
+                loading="lazy"
+            />
+
+            <span class="app-floating-icon">
+                <i class="fa-solid fa-heart"></i>
+            </span>
+        </div>
+
+        <div class="app-content">
+            <span class="section-label">COOKING MADE EASIER</span>
+
+            <h2>
+                Your kitchen companion,
+                <span>anytime, anywhere.</span>
+            </h2>
+
+            <p>
+                Take your favourite recipes wherever you go.
+                Discover delicious food inspiration and make
+                every cooking experience special.
+            </p>
+
+            <button class="app-download-btn" type="button">
+                <i class="fa-solid fa-download"></i>
+                Download Application
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+
+        <div class="testimonial-heading">
+            <span class="section-label">COMMUNITY LOVE</span>
+            <h2>What food lovers say<span>.</span></h2>
+            <p>Good food brings people together. Here's what our community thinks.</p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <article class="testimonial-card">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Corrupti eveniet alias commodi dolorem rem tempore harum
+                    nisi nemo, nihil, voluptatibus inventore impedit voluptas.
+                </p>
+
+                <div class="testimonial-user">
+                    <div class="user-avatar">U</div>
+                    <div>
+                        <h4>Happy Food Lover</h4>
+                        <span>Community Member</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
 </main>
 
 <app-footer />

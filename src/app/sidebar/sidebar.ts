@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
 
 @Component({
+  imports: [],
   selector: 'app-sidebar',
-  standalone: false,
-  templateUrl: './sidebar.html',
   styleUrl: './sidebar.css',
+  templateUrl: './sidebar.html',
 })
-export class Sidebar {}
+export class Sidebar { }

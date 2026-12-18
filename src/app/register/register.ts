@@ -1,80 +1,39 @@
-
-import { Component, inject } from '@angular/core';
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { FormsModule } from '@angular/forms';
-import { RouterLink, Router } from '@angular/router';
-import { HttpClient } from '@angular/common/http';
+import { NgForm } from '@angular/forms';
+import { Api } from '../service/api';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-register',
-  standalone: true,
-  imports: [FormsModule, RouterLink],
+  imports: [RouterLink, FormsModule],
   templateUrl: './register.html',
-  styleUrl: './register.css'
+  styleUrl: './register.css',
 })
 export class Register {
 
-  http = inject(HttpClient);
-  router = inject(Router);
+  signUpForm: any = {
+    username: "", password: "", email: ""
+  }
+  constructor(private api: Api, private router: Router) {
 
-  user = {
-    name: '',
-    email: '',
-    password: ''
-  };
+  }
 
-  confirmPassword = '';
 
-  isLoading = false;
-  errorMessage = '';
-  successMessage = '';
-
-  // Change this URL to your CooksPedia backend endpoint
-  apiUrl = 'http://localhost:5000/api/auth/register';
-
-  signup() {
-
-    this.errorMessage = '';
-    this.successMessage = '';
-
-    if (!this.user.name || !this.user.email || !this.user.password) {
-      this.errorMessage = 'Please fill all the fields.';
-      return;
-    }
-
-    if (this.user.password !== this.confirmPassword) {
-      this.errorMessage = 'Passwords do not match.';
-      return;
-    }
-
-    this.isLoading = true;
-
-    this.http.post(this.apiUrl, this.user).subscribe({
-
-      next: (response: any) => {
-
-        this.isLoading = false;
-
-        this.successMessage = response.message || 'Registration successful!';
-
-        setTimeout(() => {
-          this.router.navigate(['/signin']);
-        }, 1500);
-
+  handleSubmit(form: NgForm) {
+    console.log(form.value)
+    this.api.signUpApi(form.value).subscribe({
+      next: (val: any) => {
+        console.log(val)
+        alert("Sign Up Successfull!!")
+        this.router.navigateByUrl('/')
       },
-
-      error: (error) => {
-
-        this.isLoading = false;
-
-        this.errorMessage =
-          error.error?.message || 'Registration failed. Please try again.';
-
-        console.log(error);
-
+      error: (err: any) => {
+        console.log(err)
+        alert("Signup Failed!!")
       }
-
-    });
-
+    })
   }
 
 }

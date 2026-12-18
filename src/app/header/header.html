@@ -1,48 +1,91 @@
+
 <header class="site-header">
-    <nav class="navbar navbar-expand-lg navbar-light site-navbar">
-        <div class="container-fluid px-3 px-lg-4">
+    <nav class="navbar navbar-expand-lg site-navbar">
+        <div class="container-fluid px-3 px-lg-5">
 
             <!-- Brand -->
             <a class="navbar-brand" routerLink="/">
-                <i class="fa-solid fa-bowl-food brand-icon"></i>
-                Plate &amp; Pan
+                <span class="brand-icon">
+                    <i class="fa-solid fa-bowl-food"></i>
+                </span>
+                <span class="brand-name">Cooks<span>Pedia.</span></span>
             </a>
 
-            <!-- Toggle Button -->
-            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
-                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <!-- Toggle -->
+            <button
+                class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <!-- Navigation -->
             <div class="collapse navbar-collapse" id="mainNav">
 
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
                     <li class="nav-item">
-                        <a class="nav-link" routerLink="/" routerLinkActive="active">Start here</a>
+                        <a class="nav-link"
+                           routerLink="/"
+                           routerLinkActive="active"
+                           [routerLinkActiveOptions]="{exact:true}">
+                            Home
+                        </a>
                     </li>
+
                     <li class="nav-item">
-                        <a class="nav-link" routerLink="/recipes" routerLinkActive="active">All dishes</a>
+                        <a class="nav-link"
+                           routerLink="/recipes"
+                           routerLinkActive="active">
+                            Recipes
+                        </a>
                     </li>
+
                     <li class="nav-item">
-                        <a class="nav-link" routerLink="/about" routerLinkActive="active">Our kitchen</a>
+                        <a class="nav-link"
+                           routerLink="/about"
+                           routerLinkActive="active">
+                            About Us
+                        </a>
                     </li>
+
                     <li class="nav-item">
-                        <a class="nav-link" routerLink="/contact" routerLinkActive="active">Say hello</a>
+                        <a class="nav-link"
+                           routerLink="/contact"
+                           routerLinkActive="active">
+                            Contact
+                        </a>
                     </li>
+
                 </ul>
 
                 <!-- Search -->
                 <form class="site-search" role="search">
-                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
-                    <input type="text" placeholder="Try &quot;lemon chicken&quot;" aria-label="Search">
-                    <button type="submit" aria-label="Submit search">Go</button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="search"
+                        placeholder="Find a recipe..."
+                        aria-label="Search recipes">
+
+                    <button type="submit" aria-label="Search">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
                 </form>
 
                 <!-- Authentication -->
                 <div class="site-auth">
-                    <a class="btn-signin" routerLink="/signin">Sign in</a>
+                    <a class="btn-signin" routerLink="/signin">
+                        Sign In
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
                 </div>
+
             </div>
         </div>
     </nav>

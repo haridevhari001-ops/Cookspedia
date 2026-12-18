@@ -1,0 +1,224 @@
+
+/* =====================================
+   COOKSPEDIA - PREMIUM FOOTER
+===================================== */
+
+.site-footer {
+    background: #344c3d;
+    color: #f6f0e7;
+    padding: 65px 0 0;
+    font-family: 'DM Sans', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative background */
+.site-footer::before {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(246, 240, 231, 0.1);
+    border-radius: 50%;
+    top: -150px;
+    right: -70px;
+    pointer-events: none;
+}
+
+.footer-main {
+    padding-bottom: 45px;
+}
+
+/* Brand */
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fffdf9;
+}
+
+.footer-logo span {
+    color: #e9a27e;
+}
+
+.footer-logo i {
+    color: #e9a27e;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+.footer-brand p,
+.footer-feedback p {
+    color: rgba(246, 240, 231, 0.75);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 350px;
+}
+
+/* Social Icons */
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fffdf9;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background: #b85c38;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Footer Headings */
+
+.footer-links h4,
+.footer-feedback h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #fffdf9;
+    margin-bottom: 22px;
+}
+
+/* Quick Links */
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 13px;
+}
+
+.footer-links ul li a {
+    color: rgba(246, 240, 231, 0.75);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links ul li a:hover {
+    color: #e9a27e;
+    transform: translateX(6px);
+}
+
+/* Feedback */
+
+.footer-feedback .form-control {
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fffdf9;
+    border-radius: 10px;
+    padding: 13px;
+    font-size: 14px;
+    resize: none;
+    box-shadow: none;
+}
+
+.footer-feedback .form-control::placeholder {
+    color: rgba(246, 240, 231, 0.55);
+}
+
+.footer-feedback .form-control:focus {
+    border-color: #e9a27e;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.footer-submit-btn {
+    margin-top: 14px;
+    padding: 11px 20px;
+    background: #b85c38;
+    color: #fffdf9;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.footer-submit-btn i {
+    margin-left: 8px;
+    transition: 0.3s ease;
+}
+
+.footer-submit-btn:hover {
+    background: #91452d;
+    transform: translateY(-3px);
+}
+
+.footer-submit-btn:hover i {
+    transform: translateX(4px);
+}
+
+/* Bottom Section */
+
+.footer-bottom {
+    border-top: 1px solid rgba(246, 240, 231, 0.18);
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 13px;
+    color: rgba(246, 240, 231, 0.7);
+}
+
+.footer-bottom strong {
+    color: #fffdf9;
+}
+
+.footer-bottom i {
+    color: #e9a27e;
+    margin: 0 3px;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .site-footer {
+        padding-top: 45px;
+    }
+
+    .footer-main {
+        padding-bottom: 25px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-feedback {
+        margin-bottom: 35px;
+    }
+
+    .footer-links h4,
+    .footer-feedback h4 {
+        margin-bottom: 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}

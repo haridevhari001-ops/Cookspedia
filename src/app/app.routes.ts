@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
 import { Home } from './home/home';
-import { Recipies } from './recipies/recipies';
+import { Recipes } from './recipies/recipies';
 import { Details } from './details/details';
 import { About } from './about/about';
 import { Contact } from './contact/contact';
@@ -10,13 +10,15 @@ import { Profile } from './profile/profile';
 import { SavedRecipies } from './saved-recipies/saved-recipies';
 import { Pnf } from './pnf/pnf';
 
+
 export const routes: Routes = [
     {
         path: 'admin',
-        loadChildren: () => import('./admin-modlue/admin-modlue-module').then(module => module.AdminModlueModule)
+        loadChildren: () => import('./admin/admin-modlue-module')
+            .then(module => module.AdminModlueModule)
     },
     { path: '', component: Home },
-    { path: 'recipies', component: Recipies },
+    { path: 'recipes', component: Recipes },
     { path: 'details/:id', component: Details },
     { path: 'about', component: About },
     { path: 'contact', component: Contact },
@@ -24,5 +26,5 @@ export const routes: Routes = [
     { path: 'saved', component: SavedRecipies },
     { path: 'signin', component: Login },
     { path: 'signup', component: Register },
-    { path: '**', component: Pnf }
+    { path: '**', component: Pnf },
 ];

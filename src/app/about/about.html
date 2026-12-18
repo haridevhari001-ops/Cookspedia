@@ -1,32 +1,228 @@
-<app-header></app-header>
+```html
+<app-header />
 
-<div class="container-fluid" style="min-height: 80vh;">
-    <div class="row">
-        <div class="col-md-6 bg-dark d-flex justify-content-center">
-            <img src="https://rosepng.com/wp-content/uploads/2024/10/s11728_healthy_food_dish_isolated_on_white_background_-styli_170b6cc9-d8ba-46a5-89e5-537259b148f8_0-photoroom.png" height="400px" alt="">
+<div class="about-page">
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 about-hero-content">
+                    <span class="section-tag">OUR STORY</span>
+
+                    <h1>
+                        Good Food.
+                        <span>Great Memories.</span>
+                    </h1>
+
+                    <p>
+                        Welcome to CooksPedia! Discover 100+ delicious recipes
+                        and explore easy ways to bring creativity and flavour
+                        into your everyday cooking.
+                    </p>
+
+                    <a routerLink="/recipes" class="about-primary-btn">
+                        Explore Recipes
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="col-lg-6 about-hero-image">
+                    <div class="hero-image-circle"></div>
+
+                    <img
+                        src="https://rosepng.com/wp-content/uploads/2024/10/s11728_healthy_food_dish_isolated_on_white_background_-styli_170b6cc9-d8ba-46a5-89e5-537259b148f8_0-photoroom.png"
+                        alt="Delicious healthy food">
+
+                    <div class="hero-floating-card">
+                        <i class="fa-solid fa-utensils"></i>
+                        <div>
+                            <strong>100+ Recipes</strong>
+                            <small>Made with love</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
         </div>
-        <div class="col-md-6 d-flex flex-column justify-content-center">
-            <h6 class="display-4">Welcome To CooksPedia</h6>
-            <p>Discover 100+ recipes in your hand with the best recipes. Help you to find the easiest ways to cook</p>
+    </section>
+
+
+    <!-- About Us Section -->
+    <section class="about-story">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 story-image">
+                    <div class="story-image-bg"></div>
+
+                    <img
+                        src="https://purepng.com/public/uploads/large/purepng.com-chefcheftrained-professional-cookfood-preparationkitchenchefsexperienced-1421526669381orqyr.png"
+                        alt="Professional chef preparing food">
+                </div>
+
+                <div class="col-lg-6 story-content">
+                    <span class="section-tag">WHO WE ARE</span>
+
+                    <h2>
+                        Cooking is an art.
+                        <span>Let's create together.</span>
+                    </h2>
+
+                    <p>
+                        CooksPedia is a place for food lovers who enjoy
+                        discovering new dishes and experimenting with
+                        different flavours.
+                    </p>
+
+                    <p>
+                        Whether you are a beginner learning your first recipe
+                        or someone who loves exploring new cuisines, we make
+                        it easier to find recipes and enjoy the cooking journey.
+                    </p>
+
+                    <p>
+                        Our goal is simple: make cooking accessible,
+                        enjoyable, and inspiring for everyone.
+                    </p>
+
+                    <a routerLink="/recipes" class="about-outline-btn">
+                        Discover More
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
         </div>
-    </div>
-    <div class="row">
-        <div class="col-md-6 p-3">
-            <h3>About Us</h3>
-            <p style="text-align: justify;">
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Omnis a, obcaecati distinctio nesciunt ea voluptates molestiae quibusdam ullam dicta, quae quos reiciendis rerum, veritatis at suscipit magnam itaque. Consequuntur, officia! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sunt fugiat temporibus placeat modi aperiam cum. Quasi necessitatibus esse possimus ea, perferendis hic et? Asperiores, voluptatem eum! Omnis cupiditate repellendus quibusdam!
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="about-features">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <span class="section-tag">WHY COOKSPEDIA</span>
+                <h2>What Makes Us Special?</h2>
+                <p>Everything you need to make your cooking journey better.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <h4>Easy Recipes</h4>
+                        <p>
+                            Discover simple recipes with easy-to-follow
+                            cooking instructions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h4>Explore Flavours</h4>
+                        <p>
+                            Explore different cuisines, ingredients,
+                            and exciting food combinations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <h4>Made with Love</h4>
+                        <p>
+                            Find inspiration and enjoy every moment
+                            you spend creating delicious food.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Our Chefs Section -->
+    <section class="chefs-section">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <span class="section-tag">OUR TEAM</span>
+                <h2>Meet Our Chefs</h2>
+                <p>The people behind the passion for great food.</p>
+            </div>
+
+            <div class="table-responsive chef-table-wrapper">
+                <table class="table chef-table align-middle">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Joining Date</th>
+                            <th>Salary</th>
+                            <th>Attendance</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @for(chef of chefs; track chef.id) {
+                            <tr>
+                                <td>{{chef.id}}</td>
+                                <td class="chef-name">
+                                    {{chef.name | uppercase}}
+                                </td>
+                                <td>
+                                    {{chef.joining_date | date:'longDate'}}
+                                </td>
+                                <td>
+                                    {{chef.salary | currency:'INR'}}
+                                </td>
+                                <td>
+                                    <span class="attendance-badge">
+                                        {{chef.attendance | percent}}
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="about-cta">
+        <div class="container text-center">
+            <span class="section-tag">LET'S GET COOKING</span>
+
+            <h2>Your Next Favourite Recipe Awaits!</h2>
+
+            <p>
+                Explore delicious ideas and make something special today.
             </p>
-            <p style="text-align: justify;">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis pariatur dolores quisquam numquam modi.
-                Qui, ullam illum? Eaque, corporis facere? Ducimus nostrum tempore inventore praesentium? Vel earum ipsa asperiores dolores.
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            </p>
-            <a routerLink="/" class="btn btn-primary">Click To Know More</a>
+
+            <a routerLink="/recipes" class="about-primary-btn">
+                Browse Recipes
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
         </div>
-        <div class="col-md-6 d-flex justify-content-center">
-            <img src="https://purepng.com/public/uploads/large/purepng.com-chefcheftrained-professional-cookfood-preparationkitchenchefsexperienced-1421526669381orqyr.png" height="450px" alt="">
-        </div>
-    </div>
+    </section>
 
 </div>
-<app-footer></app-footer>
+
+<app-footer />
+```

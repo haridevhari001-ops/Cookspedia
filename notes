@@ -8,4 +8,4 @@ LL is an agular technique  in wich a particular module or component is loaded on
 Angular Module:
 
 cmd=>
- -module_name>ng g c <component_name> --no-standalone
+ <!-- -module_name>ng g c <component_name> --no-standalone -->

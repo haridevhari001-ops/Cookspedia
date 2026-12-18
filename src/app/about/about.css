@@ -1,0 +1,501 @@
+/* =====================================
+   COOKSPEDIA - ABOUT PAGE
+===================================== */
+
+.about-page {
+    --cream: #f6f0e7;
+    --white: #fffdf9;
+    --terracotta: #b85c38;
+    --terracotta-dark: #91452d;
+    --green: #344c3d;
+    --dark: #272521;
+    --muted: #81796f;
+
+    background: var(--cream);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    overflow: hidden;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+
+/* =====================================
+   COMMON ELEMENTS
+===================================== */
+
+.section-tag {
+    display: inline-block;
+    color: var(--terracotta);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.about-hero {
+    padding: 75px 0 85px;
+    background: var(--cream);
+}
+
+.about-hero-content {
+    padding-right: 50px;
+}
+
+.about-hero-content h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.about-hero-content h1 span {
+    display: block;
+    color: var(--terracotta);
+    font-style: italic;
+}
+
+.about-hero-content p {
+    max-width: 470px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.about-primary-btn,
+.about-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.about-primary-btn {
+    background: var(--terracotta);
+    color: white;
+}
+
+.about-primary-btn:hover {
+    background: var(--terracotta-dark);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.about-primary-btn i,
+.about-outline-btn i {
+    transition: 0.3s ease;
+}
+
+.about-primary-btn:hover i,
+.about-outline-btn:hover i {
+    transform: translateX(5px);
+}
+
+
+/* Hero Image */
+
+.about-hero-image {
+    min-height: 420px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image-circle {
+    position: absolute;
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    background: #e8d8c3;
+}
+
+.about-hero-image img {
+    width: 100%;
+    max-width: 460px;
+    height: 420px;
+    object-fit: contain;
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 20px 20px rgba(39, 37, 33, 0.1));
+    animation: aboutFloat 4s ease-in-out infinite;
+}
+
+.hero-floating-card {
+    position: absolute;
+    z-index: 2;
+    bottom: 35px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--white);
+    padding: 15px 20px;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(39, 37, 33, 0.1);
+}
+
+.hero-floating-card > i {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5e5da;
+    color: var(--terracotta);
+    border-radius: 10px;
+}
+
+.hero-floating-card strong,
+.hero-floating-card small {
+    display: block;
+}
+
+.hero-floating-card strong {
+    font-size: 14px;
+}
+
+.hero-floating-card small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* =====================================
+   STORY SECTION
+===================================== */
+
+.about-story {
+    background: var(--white);
+    padding: 90px 0;
+}
+
+.story-image {
+    position: relative;
+    min-height: 440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.story-image-bg {
+    position: absolute;
+    width: 80%;
+    height: 85%;
+    background: #e8d8c3;
+    border-radius: 25px;
+    transform: rotate(-5deg);
+}
+
+.story-image img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    height: 430px;
+    object-fit: contain;
+}
+
+.story-content {
+    padding-left: 45px;
+}
+
+.story-content h2 {
+    font-size: clamp(32px, 4vw, 43px);
+    line-height: 1.3;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.story-content h2 span {
+    color: var(--terracotta);
+    display: block;
+    font-style: italic;
+}
+
+.story-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.about-outline-btn {
+    border: 1px solid var(--terracotta);
+    color: var(--terracotta);
+    margin-top: 10px;
+}
+
+.about-outline-btn:hover {
+    background: var(--terracotta);
+    color: white;
+}
+
+
+/* =====================================
+   FEATURES SECTION
+===================================== */
+
+.about-features {
+    padding: 85px 0;
+    background: var(--cream);
+}
+
+.feature-card {
+    height: 100%;
+    padding: 35px 28px;
+    background: var(--white);
+    border-radius: 18px;
+    border: 1px solid #eee4d8;
+    transition: 0.35s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 35px rgba(39, 37, 33, 0.08);
+}
+
+.feature-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5e5da;
+    color: var(--terracotta);
+    border-radius: 15px;
+    font-size: 23px;
+    margin-bottom: 23px;
+}
+
+.feature-card h4 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* =====================================
+   CHEFS SECTION
+===================================== */
+
+.chefs-section {
+    background: var(--white);
+    padding: 85px 0;
+}
+
+.chef-table-wrapper {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #eee4d8;
+    box-shadow: 0 12px 30px rgba(39, 37, 33, 0.04);
+}
+
+.chef-table {
+    margin: 0;
+    min-width: 650px;
+}
+
+.chef-table thead th {
+    background: var(--green);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 19px 22px;
+    border: none;
+}
+
+.chef-table tbody td {
+    padding: 18px 22px;
+    color: var(--muted);
+    font-size: 14px;
+    border-color: #eee8df;
+}
+
+.chef-table tbody tr {
+    transition: 0.25s ease;
+}
+
+.chef-table tbody tr:hover {
+    background: #faf5ed;
+}
+
+.chef-name {
+    color: var(--dark) !important;
+    font-weight: 700;
+}
+
+.attendance-badge {
+    display: inline-block;
+    background: #e5eee6;
+    color: var(--green);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   CALL TO ACTION
+===================================== */
+
+.about-cta {
+    background: var(--green);
+    color: var(--white);
+    padding: 75px 20px;
+}
+
+.about-cta .section-tag {
+    color: #e9a27e;
+}
+
+.about-cta h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    color: rgba(255, 253, 249, 0.75);
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+@keyframes aboutFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+    .about-hero-content {
+        padding-right: 15px;
+    }
+
+    .about-hero-image {
+        margin-top: 35px;
+    }
+
+    .story-content {
+        padding-left: 15px;
+        margin-top: 35px;
+    }
+
+    .hero-floating-card {
+        left: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 55px 0;
+    }
+
+    .about-hero-content {
+        text-align: center;
+    }
+
+    .about-hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .about-hero-image {
+        min-height: 330px;
+    }
+
+    .hero-image-circle {
+        width: 270px;
+        height: 270px;
+    }
+
+    .about-hero-image img {
+        height: 320px;
+    }
+
+    .hero-floating-card {
+        bottom: 5px;
+        left: 0;
+    }
+
+    .about-story,
+    .about-features,
+    .chefs-section {
+        padding: 60px 0;
+    }
+
+    .story-image {
+        min-height: 320px;
+    }
+
+    .story-image img {
+        height: 320px;
+    }
+
+    .story-content {
+        margin-top: 35px;
+    }
+
+    .feature-card {
+        padding: 28px 23px;
+    }
+
+    .about-cta {
+        padding: 60px 15px;
+    }
+}

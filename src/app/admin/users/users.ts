@@ -1,14 +1,11 @@
-
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { Sidebar } from '../sidebar/sidebar';
 
 @Component({
-  selector: 'app-recipes',
-  imports: [RouterLink, ],
+  selector: 'app-users',
+  standalone: true,
+  imports: [Sidebar],
   templateUrl: './users.html',
   styleUrl: './users.css'
 })
-export class Users {
-
-}
+export class Users { }

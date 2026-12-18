@@ -1,11 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Header } from '../header/header';
-import { Footer } from '../footer/footer';
+
 @Component({
+  imports: [RouterLink],
   selector: 'app-pnf',
-  imports: [RouterLink, Header, Footer],
-  templateUrl: './pnf.html',
   styleUrl: './pnf.css',
+  templateUrl: './pnf.html',
 })
 export class Pnf { }

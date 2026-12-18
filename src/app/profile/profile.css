@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap');
+
+:host {
+  --navy: #000000;
+  --yellow: #ffd426;
+  --yellow-hover: #f2c100;
+  --yellow-tint: rgba(255, 212, 38, 0.16);
+  --bg: #eef1f9;
+  --surface: #ffffff;
+  --surface-muted: #f4f6fc;
+  --text-secondary: #3c436b;
+  --border: rgba(3, 5, 36, 0.16);
+  --border-yellow: rgba(255, 212, 38, 0.28);
+
+  display: block;
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  color: var(--navy);
+}
+
+.profile-page {
+  background-color: var(--bg);
+  color: var(--navy);
+  padding: 28px 16px 48px;
+}
+
+/* Profile Header Banner (#030524 + #ffd426) */
+.profile-hero {
+  max-width: 1280px;
+  margin: 0 auto;
+  background-color: var(--navy);
+  color: var(--yellow);
+  border: 1.5px solid var(--border-yellow);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 18px 42px rgba(3, 5, 36, 0.2);
+}
+
+.profile-avatar {
+  background-color: var(--navy-mid);
+  border: 4px solid var(--yellow);
+  box-shadow: 0 12px 28px rgba(3, 5, 36, 0.45);
+  object-fit: cover;
+}
+
+.profile-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: var(--yellow);
+  color: var(--navy);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.profile-username {
+  margin: 0 0 12px;
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--yellow);
+}
+
+.profile-bio {
+  margin: 0 0 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.72;
+  color: rgba(255, 212, 38, 0.84);
+}
+
+.profile-sidebar-wrap {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-yellow);
+}
+
+/* Downloaded Recipes Section */
+.downloads-section {
+  max-width: 1280px;
+  margin: 32px auto 0;
+  padding: 28px 26px 34px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 14px 34px rgba(3, 5, 36, 0.09);
+}
+
+.downloads-header {
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.downloads-eyebrow {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background-color: var(--yellow);
+  color: var(--navy);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.downloads-title {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.downloaded-card {
+  background-color: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(3, 5, 36, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.downloaded-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--navy);
+  box-shadow: 0 16px 32px rgba(3, 5, 36, 0.14);
+}
+
+.downloaded-card img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  background-color: var(--navy);
+}
+
+.downloaded-card .card-body {
+  padding: 16px 18px;
+  background-color: var(--navy);
+  color: var(--yellow);
+}
+
+.downloaded-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: var(--yellow);
+  color: var(--navy);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.downloaded-card .card-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--yellow);
+}
+
+@media (max-width: 576px) {
+  .downloads-section {
+    padding: 22px 16px 26px;
+  }
+}

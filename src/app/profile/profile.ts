@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
 import { Header } from '../header/header';
 import { Footer } from '../footer/footer';
-import { ProfileSidebar } from '../profile-sidebar/profile-sidebar';
-
+import { Sidebar } from '../sidebar/sidebar'
 @Component({
   selector: 'app-profile',
-  imports: [Header, Footer, ProfileSidebar],
+  imports: [Header, Footer, Sidebar],
   templateUrl: './profile.html',
   styleUrl: './profile.css',
 })
-export class Profile { }
+export class Profile {
+
+}

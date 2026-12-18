@@ -11,7 +11,18 @@ import { Feedback } from './feedback/feedback';
 import { Sidebar } from './sidebar/sidebar';
 
 @NgModule({
-  declarations: [Users, Dashboard, Downloads, Recipes, ManageRecipe, Feedback, Sidebar],
-  imports: [CommonModule, AdminModlueRoutingModule],
+  declarations: [
+    Dashboard,
+    Downloads,
+    ManageRecipe,
+    Feedback
+  ],
+  imports: [
+    Users,
+    Recipes,
+    Sidebar,
+    CommonModule,
+    AdminModlueRoutingModule
+  ],
 })
-export class AdminModlueModule {}
+export class AdminModlueModule { }

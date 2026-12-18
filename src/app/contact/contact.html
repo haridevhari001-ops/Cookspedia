@@ -1,141 +1,240 @@
-<app-header></app-header>
 
-<section class="contact-section">
-    <div class="container-fluid">
-        <div class="contact-intro">
-            <h1>Say hello.</h1>
+<app-header />
+
+<div class="contact-page">
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container text-center">
+            <span class="section-tag">WE'RE HERE FOR YOU</span>
+            <h1>Let's Talk <span>Food!</span></h1>
             <p>
-                Found a recipe that worked, or one that did not? Tell us. Every message is read by the same small
-                team that tests the dishes, and we answer within two working days.
+                Have a question, suggestion, or just want to share your
+                cooking experience? We'd love to hear from you.
             </p>
-        </div>
-
-        <div class="row g-5">
-
-            <!-- Contact Information -->
-            <div class="col-lg-6 contact-info">
-                <h2 class="section-title">Get in touch</h2>
-
-                <p class="contact-description">
-                    Questions about a method, a substitution or a measurement are the most useful messages we get.
-                    Include the name of the dish and what happened, and we will help you sort it out.
-                </p>
-
-                <div class="contact-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>Address: ABC Building, London, xxx</span>
-                </div>
-
-                <div class="contact-item">
-                    <i class="fa-solid fa-phone"></i>
-                    <span>Phone: 98xxxxxxxx</span>
-                </div>
-
-                <div class="contact-item">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>Email: hello&#64;plateandpan.com</span>
-                </div>
-
-                <div class="social-links">
-                    <a href="#" aria-label="Instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a href="#" aria-label="Facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-                    <a href="#" aria-label="X">
-                        <i class="fa-brands fa-x-twitter"></i>
-                    </a>
-                    <a href="#" aria-label="YouTube">
-                        <i class="fa-brands fa-youtube"></i>
-                    </a>
-                </div>
+            <div class="hero-decoration">
+                <i class="fa-solid fa-utensils"></i>
             </div>
+        </div>
+    </section>
 
-            <!-- Testimonial Form -->
-            <div class="col-lg-5 offset-lg-1">
-                <div class="testimonial-card">
 
-                    <h2>Share your experience</h2>
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row g-5 align-items-start">
 
-                    <form>
-                        <div class="mb-3">
-                            <input type="text" class="form-control" placeholder="Your name" aria-label="Name" required>
+                <!-- Contact Information -->
+                <div class="col-lg-6 contact-info">
+
+                    <span class="section-tag">GET IN TOUCH</span>
+
+                    <h2 class="section-title">
+                        We'd Love to <span>Hear From You.</span>
+                    </h2>
+
+                    <p class="contact-description">
+                        Whether you're looking for recipe inspiration,
+                        need assistance, or have ideas to share, feel
+                        free to reach out. Your feedback helps us make
+                        CooksPedia better.
+                    </p>
+
+                    <!-- Contact Details -->
+                    <div class="contact-details">
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h5>Our Location</h5>
+                                <p>ABC Building, Calicut, Kerala</p>
+                            </div>
                         </div>
 
-                        <div class="mb-3">
-                            <input type="email" class="form-control" placeholder="Your email" aria-label="Email"
-                                required>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h5>Phone Number</h5>
+                                <p>987xxxxx</p>
+                            </div>
                         </div>
 
-                        <div class="mb-3">
-                            <textarea class="form-control" rows="3" placeholder="What did you cook, and how did it go?"
-                                aria-label="Testimony" required></textarea>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5>Email Address</h5>
+                                <p>cookspedia@gmail.com</p>
+                            </div>
                         </div>
 
-                        <p class="terms-text">
-                            By submitting, you agree to the website's terms and conditions. We may show your name
-                            and message on the site.
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="social-section">
+                        <h5>Follow Our Journey</h5>
+
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="#" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+
+                            <a href="#" aria-label="X">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+
+                            <a href="#" aria-label="YouTube">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- Testimony Form -->
+                <div class="col-lg-6">
+
+                    <div class="testimonial-card">
+
+                        <div class="form-heading">
+                            <div class="form-icon">
+                                <i class="fa-solid fa-comment-dots"></i>
+                            </div>
+
+                            <div>
+                                <span class="section-tag">YOUR VOICE MATTERS</span>
+                                <h3>Share Your Experience</h3>
+                            </div>
+                        </div>
+
+                        <p class="form-description">
+                            Tell us what you think about CooksPedia.
+                            Your feedback means a lot to us!
                         </p>
 
-                        <div class="text-end">
-                            <button type="submit" class="submit-btn">
-                                Send my story
-                            </button>
-                        </div>
-                    </form>
+                        <form
+                            [formGroup]="testimonyForm"
+                            (ngSubmit)="handleSubmit()">
+
+                            <!-- Name -->
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+
+                                <input
+                                    id="name"
+                                    type="text"
+                                    formControlName="name"
+                                    placeholder="Enter your name"
+                                    class="form-control">
+
+                                @if(testimonyForm.controls['name'].touched &&
+                                testimonyForm.controls['name'].invalid) {
+                                    <small class="validation-error">
+                                        *Please enter a valid name.
+                                    </small>
+                                }
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+
+                                <input
+                                    id="email"
+                                    type="email"
+                                    formControlName="email"
+                                    placeholder="Enter your email"
+                                    class="form-control">
+
+                                @if(testimonyForm.controls['email'].touched &&
+                                testimonyForm.controls['email'].invalid) {
+                                    <small class="validation-error">
+                                        *Please enter a valid email address.
+                                    </small>
+                                }
+                            </div>
+
+                            <!-- Testimony -->
+                            <div class="form-group">
+                                <label for="testimony">Your Feedback</label>
+
+                                <textarea
+                                    id="testimony"
+                                    formControlName="testimony"
+                                    placeholder="Write your experience here..."
+                                    rows="5"
+                                    class="form-control">
+                                </textarea>
+
+                                @if(testimonyForm.controls['testimony'].touched &&
+                                testimonyForm.controls['testimony'].invalid) {
+                                    <small class="validation-error">
+                                        *Please enter your feedback.
+                                    </small>
+                                }
+                            </div>
+
+                            <!-- Terms -->
+                            <p class="terms-text">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                By submitting, you agree to our terms and
+                                conditions. We may display your feedback
+                                on our website.
+                            </p>
+
+                            <!-- Submit -->
+                            <div class="text-end">
+                                <button
+                                    type="submit"
+                                    class="submit-btn"
+                                    [disabled]="testimonyForm.invalid">
+
+                                    Send Feedback
+                                    <i class="fa-solid fa-arrow-right"></i>
+
+                                </button>
+                            </div>
+
+                        </form>
+
+                    </div>
 
                 </div>
-            </div>
 
+            </div>
         </div>
+    </section>
 
-    </div>
-</section>
 
-<!-- Footer -->
-<footer class="contact-footer">
-    <div class="container-fluid">
-        <div class="row g-4">
+    <!-- Bottom CTA -->
+    <section class="contact-cta">
+        <div class="container text-center">
+            <i class="fa-solid fa-heart"></i>
 
-            <div class="col-lg-5">
-                <h3 class="footer-brand">
-                    <i class="fa-solid fa-bowl-food"></i> Plate &amp; Pan
-                </h3>
+            <h2>Cooking Is Better Together.</h2>
 
-                <p>
-                    A small shelf of recipes we have cooked more than once. Short ingredient lists, numbered steps,
-                    and timings that match a real kitchen.
-                </p>
-            </div>
+            <p>
+                Keep exploring, keep experimenting, and keep sharing
+                your love for food.
+            </p>
 
-            <div class="col-lg-3 footer-links">
-                <h3>Find your way</h3>
-
-                <a routerLink="/">Start here</a>
-                <a routerLink="/recipes">All dishes</a>
-                <a routerLink="/about">Our kitchen</a>
-                <a routerLink="/contact">Say hello</a>
-                <a routerLink="/signin">Sign in</a>
-            </div>
-
-            <div class="col-lg-4">
-                <h3>Tell us how we're doing</h3>
-
-                <form>
-                    <textarea class="form-control feedback-input" rows="2" placeholder="Your feedback"
-                        aria-label="Feedback"></textarea>
-
-                    <button type="submit" class="feedback-btn">
-                        Send feedback
-                    </button>
-                </form>
-            </div>
-
+            <a routerLink="/recipes" class="contact-cta-btn">
+                Explore Recipes
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
         </div>
+    </section>
 
-        <div class="copyright">
-            &copy; 2026 Plate &amp; Pan. All rights reserved.
-        </div>
-    </div>
-</footer>
+</div>
+
+<app-footer />

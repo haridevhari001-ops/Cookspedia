@@ -1,49 +1,39 @@
-<app-header />
-<!-- Recipes -->
-<div class="container-fluid" style="min-height: 80vh;">
-    <div class="row">
-        <div class="col-sm-12 col-md-3 p-2 border-end">
-            <h4>Filters</h4>
-            <button class="btn w-100 my-2">All</button>
-            <!-- cuisine filter -->
-            <button class="btn w-100 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#cuisine"
-                aria-expanded="false" aria-controls="collapseExample">
-                Cuisine<i class="fa-solid fa-chevron-down text-dark"></i>
-            </button>
-            <div class="collapse w-100" id="cuisine">
-                <div class="card card-body">
-                    Cuisine Filters
-                </div>
-            </div>
-            <!-- meal-type filter -->
-            <button class="btn w-100 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#mealType"
-                aria-expanded="false" aria-controls="collapseExample">
-                Meal Type<i class="fa-solid fa-chevron-down text-dark"></i>
-            </button>
-            <div class="collapse w-100" id="mealType">
-                <div class="card card-body">
-                    Meal-type Filters
-                </div>
-            </div>
+<div class="pnf-page">
+
+    <div class="decorative-circle circle-one"></div>
+    <div class="decorative-circle circle-two"></div>
+
+    <div class="pnf-content">
+
+        <span class="eyebrow">TasteTrove / PAGE NOT FOUND</span>
+
+        <div class="error-illustration">
+            <span class="error-leaf">✳</span>
+            <h1 class="error-code">404</h1>
+            <span class="error-leaf leaf-two">✿</span>
         </div>
-        <div class="col-sm-12 col-md-9 p-2">
-            <div class="d-flex justify-content-between align-items-center">
-                <h4 class="display-3">Recipes</h4>
-                <div class="w-50">
-                    <input type="search" placeholder="Enter Keyword to search" class="form-control">
-                </div>
-            </div>
-            <div class="d-flex justify-content-around flex-wrap gap-2">
-                <div class="card" style="width: 18rem;">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGPaL1UyCty8..."
-                        class="card-img-top" height="300px" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title text-center">Biriyani</h5>
-                        <p class="card-text text-center">Indian</p>
-                    </div>
-                </div>
-            </div>
+
+        <div class="pnf-divider"></div>
+
+        <h2>Oops! This recipe<br>
+            <em>isn't on the menu.</em>
+        </h2>
+
+        <p>
+            The page you're looking for seems to have wandered
+            out of our kitchen. Let's get you back to something delicious.
+        </p>
+
+        <a routerLink="/" class="home-button">
+            <span>Back to Home</span>
+            <span class="button-arrow">↗</span>
+        </a>
+
+        <div class="pnf-footer">
+            <span>GOOD FOOD. GOOD STORIES.</span>
+            <span>TasteTrove © 2026</span>
         </div>
+
     </div>
+
 </div>
-<app-footer />
